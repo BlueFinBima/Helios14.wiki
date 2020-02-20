@@ -1,1 +1,1 @@
-Changelog
+[Change Log](https://github.com/BlueFinBima/Helios/wiki/Change-Log)
