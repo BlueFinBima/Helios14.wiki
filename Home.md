@@ -1,4 +1,4 @@
-# Helios - A Project so bright, you can't see the Bandits ! # 
+# Helios - A Project so Bright, you can't see the Bandits ! # 
 Helios is a Virtual Cockpit Simulator primarily for use with DCS and BMS.
 
 This is the wiki for the source code repository for the Helios Virtual Cockpit System for DCS World and BMS. This repository is for core and module developers use. If you are looking for end user downloads and documentation please visit http://www.gadrocsworkshop.com.
