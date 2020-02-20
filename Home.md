@@ -7,7 +7,7 @@ Helios is composed to two programs, the first Profile Editor allows the creation
 
 The Helios Control Center program executes the profile that was created by the Profile Editor and displays the virtual cockpit, usually on a touch screen, for the virtual pilot to interact with.
 
-When the aircraft specific interface is deployed from the Profile Editor, it creates an export.lua script file in the %userprofile%\saved games\DCS\Scripts\ directory, and this is the code that is invoked by DCS at aircraft start-up, and communicates with the Control Center over a UDP link.
+When the aircraft specific interface is deployed from the Profile Editor, it creates an export.lua script file in the `%userprofile%\saved games\DCS\Scripts\` directory, and this is the code that is invoked by DCS at aircraft start-up, and communicates with the Control Center over a UDP link.  BMS is implemented via a shared memory interface.
 
-There is a very short, basic overview of Helios on YouTube
+There is a very short, basic overview of Helios on [YouTube](https://youtu.be/78to_NENQT8)
 
