@@ -4,4 +4,4 @@
 * [Developing Profiles](https://github.com/BlueFinBima/Helios/wiki/Information-for-Profile-Developers)
 * [Developing Helios](https://github.com/BlueFinBima/Helios/wiki/Information-for-Helios-Developers)
 * [Video Guides](https://github.com/BlueFinBima/Helios/wiki/Video-Resources-for-Helios)
-* [User Guides](https://github.com/BlueFinBima/Helios/wiki/User-Guide)
+* [User Guide](https://github.com/BlueFinBima/Helios/wiki/User-Guide)
