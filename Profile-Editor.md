@@ -1,4 +1,6 @@
-The Helios Profile Editor is the primary editor for creating, modifying, and installing Helios profiles.  By contrast, the [[Control Center]] is just a "player" for the profile that runs it when in use, and which can never modify a profile.
+The Helios Profile Editor is the primary editor for creating, modifying, and installing Helios profiles.  However, it cannot run the profile, so the controls will not respond to changes when opened in the Profile Editor.
+
+By contrast, the [[Control Center]] is just a "player" for the profile that runs it when in use, and which can never modify a profile.
 
 The Profile Editor contains a number of views that can be moved, resized, and in some cases hidden.  The views include:
 
