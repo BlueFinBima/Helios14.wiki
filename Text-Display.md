@@ -24,7 +24,5 @@ Finally, you install this list into the Text Edit's "Parser Info" property and t
 
 Note that you have to click on another control (not the "Parser Info" box) before you save the profile, because changes to the Parser Info are not written back until you select another control ("change focus.")
 
-Here's an example:
-[[profiles/TextEdit.hpf]]
 
 
