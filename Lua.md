@@ -1,7 +1,7 @@
 [[Lua|https://www.lua.org/manual/]] is a script language that is used in a number of different contexts where you may encounter it, and this can be confusing.  This page will try to enumerate where Lua is used in a Helios environment.
 
 # DCS #
-DCS uses (as of DCS 2.5.5), Lua 5.1 as its main script language.  
+DCS uses (as of DCS 2.5.5) Lua 5.1 as its main script language.  
 
 ## DCS uses Lua as configuration ##
 Several of the important configuration files in DCS are actually Lua script files.  Most importantly for Helios profiles, the [[Monitor Setup]] files are actually Lua scripts.  These scripts are executed in a very limited [[Sandbox]] that allows only access to certain variables from the screen configuration and each such script sets up a number of globals that are then discovered by DCS.
