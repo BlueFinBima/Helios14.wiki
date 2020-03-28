@@ -1,6 +1,6 @@
 The Text Display control is similar to the [[Panel Decorations: Label|Panel Decorations Label]] but adds some additional features:
 
-- Text Padding, which functions like text padding in HTML
+- Text Padding, which functions like text padding in HTML/CSS
 - a simple Parser that can map values
 
 ## Parser ##
