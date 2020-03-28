@@ -1,7 +1,10 @@
 # Helios - A Project so Bright, you can't see the Bandits Attacking ! # 
 Helios is a Virtual Cockpit Simulator primarily for use with DCS and BMS.
 
-This is the wiki for the source code repository for the Helios Virtual Cockpit System for [[DCS World|DCS]] and [[BMS]]. This repository is for core and module developers use. If you are looking for end user downloads and documentation please visit http://www.gadrocsworkshop.com.
+This is the wiki for the source code repository for the Helios Virtual Cockpit System for [[DCS World|DCS]] and [[BMS]]. This repository is for core and module developers use. 
+
+Downloads of releases for end users are located at https://github.com/BlueFinBima/Helios/releases
+and user documentation is currently very limited.  There are some pages in this wiki that are created in response to user questions, but no comprehensive manual is available since the original developer's website http://gadrocsworkshop.com was deleted.
 
 Helios is composed to two programs, the first being the [[Profile Editor]], which allows the creation of virtual cockpits. Visual [[components|Control]] in the profile can then be bound to an [[interface|Interface]], which allows communication between the simulator and the virtual cockpit. Input [[bindings|Binding]] take interface [[triggers|Trigger]] and link them to [[actions|Action]] on the visual components. Output bindings take [[triggers|Trigger]] in the virtual cockpit, and link them to [[actions|Action]] on the interface into the simulator. The interface that gets bound to the visual components is usually aircraft-specific.
 
