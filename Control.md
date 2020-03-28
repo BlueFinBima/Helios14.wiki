@@ -1,3 +1,3 @@
-A Helios Control is a graphical object that can represent something very simple like a single [[lamp|Indicators/Green Light]], a [[Text Display]], a single analog dial (like an [[Altimeter]]) or even a complete cockpit device like a [[UFC]] with all of its buttons and displays included.
+A Helios Control is a graphical object that can represent something very simple like a single [[lamp|Indicators/Green Light]], a [[Text Display]], a single analog dial (like an "Indicated Airspeed" gauge) or even a [[complete cockpit device|Composite Device]] like a UFC with all of its buttons and displays included.
 
 Controls are usually built into Helios, but developer can create plugins for Helios that add additional controls.  This does not mean you need to be a developer to extend Helios.  Instead, you can create [[Template]]s to customize existing controls or even combine multiple controls into a more complex assembly.
