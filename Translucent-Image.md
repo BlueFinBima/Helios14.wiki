@@ -1,4 +1,4 @@
-[back](https://github.com/BlueFinBima/Helios/wiki/Information-for-Profile-Developers)
+[back to panel decorations](https://github.com/BlueFinBima/Helios/wiki/Information-for-Profile-Developers)
 
 
 This control let you import a image from file and use it on the profile.
