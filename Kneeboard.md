@@ -9,3 +9,9 @@ In this example the control is used to create a Kneeboard with diferent airport 
 Then the butons are used to activate the correct page number:
 ![](https://i.imgur.com/EH8ZEQ2.png)
 
+
+In this  example the kneeboard control has been used to show the weapon selected on the F14 profile, and controlled by a DCS value:
+![](https://i.imgur.com/37GJB4F.png)
+
+
+
