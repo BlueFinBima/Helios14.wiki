@@ -1,3 +1,6 @@
+[back](https://github.com/BlueFinBima/Helios/wiki/Information-for-Profile-Developers)
+
+
 This control draw a rectangle that can be filled using a binding in the Set Height property.
 
 
