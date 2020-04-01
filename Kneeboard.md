@@ -11,7 +11,7 @@ Then the butons are used to activate the correct page number:
 
 
 In this  example the kneeboard control has been used to show the weapon selected on the F14 profile, and controlled by a DCS value:
-![](https://i.imgur.com/37GJB4F.png)
+![](https://i.imgur.com/RqCAKSp.png)
 
 
 
