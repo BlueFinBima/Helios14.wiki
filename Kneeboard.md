@@ -1,3 +1,11 @@
 [back to panel decorations](https://github.com/BlueFinBima/Helios/wiki/Information-for-Profile-Developers)
 
 
+With this control you can create a collection of images, and then only one of them will be visible. Using the binging you can select the page to view.
+
+In this example the control is used to create a Kneeboard with diferent airport charts:
+https://i.imgur.com/dB3IHRN.png
+
+Then the butons are used to activate the correct page number:
+![](https://i.imgur.com/EH8ZEQ2.png)
+
