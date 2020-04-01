@@ -1,5 +1,9 @@
 This control let you import a image from file and use it on the profile.
 This image can have a default Opacity or use the bindings to adjust the opacity using variable values.
 
-In this example the image is used o create a crystal efect over the Instrument:
+In this example the image is used to create a crystal efect over the Instrument:
 ![](https://i.imgur.com/EZ27Rfp.png)
+
+
+
+
