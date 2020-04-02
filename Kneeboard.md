@@ -1,5 +1,6 @@
 [back to panel decorations](https://github.com/BlueFinBima/Helios/wiki/Information-for-Profile-Developers)
 
+![](https://i.imgur.com/B1dtZ46.png)
 
 With this control you can create a collection of images, and then only one of them will be visible. Using the binging you can select the page to view.
 
