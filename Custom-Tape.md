@@ -3,7 +3,7 @@
 ![](https://i.imgur.com/Lyd4RH2.png)
 
 This control let you create complex instruments, like the ADI, HSI or compass on diferent airplanes.
-Tt got 3 main components:
+It got 3 main components:
 - Rotation
 - Horizontal movement
 - Vertical movement
