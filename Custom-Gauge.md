@@ -16,8 +16,8 @@ In the needle section you can define:
 The rotation pivot is represented as a red dot. This pivot is the rotation axis of the needle and can be positioned in any place inside the gauge
 
 Pivot values:
-- Pivot X of the needle relative to his size
-- Pivot Y of the needle relative to his size
+- Pivot X, position x of the pivot inside the gauge
+- Pivot Y, position y of the pivot inside the gauge
 
 Rotation Range:
 - Min, position of the needle at the minimun value
@@ -34,10 +34,12 @@ In beheviour section you can define:
 
 Here the Custom gauge is used to create the VVI instrument in the A10C profile:
 
+
 ![](https://i.imgur.com/8hMrHf1.png)
 
 
 In this example, a two needles instrument has been created using two custom gauges inside a panel. The gauge on the top ( the small one) has his blackground plate image asigned to a transparent image, so is invisible:
+
 
 ![](https://i.imgur.com/pVnHcAC.png)
 
