@@ -7,6 +7,11 @@
 * [Rectangle](https://github.com/BlueFinBima/Helios/wiki/rectangle)
 * [line](https://github.com/BlueFinBima/Helios/wiki/line)
 
+### Potentiometers
+* [Endless Potentiometer](https://github.com/BlueFinBima/Helios/wiki/Endless-Potentiometer)
+* [Potentiomter Trans & Rot](https://github.com/BlueFinBima/Helios/wiki/Potentiomter-Trans-Rot)
+* [Potentiometer-Knob 1](https://github.com/BlueFinBima/Helios/wiki/Potentiometer)
+
 ### Rockers
 * [Kneeboard Switch](https://github.com/BlueFinBima/Helios/wiki/Kneeboard-Switch)
 
