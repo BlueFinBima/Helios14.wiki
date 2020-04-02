@@ -13,3 +13,10 @@ The potentiometer let move the control in vertical and horizontal, if those acti
 
 The "One on one" Checkbox let the potentiometer move by pixels, so the movement and the value changes can be syncronized and absolute
 
+
+In this example two Potentiometers Trans & Rot used to create the throtles on the A10C profile:
+
+![](https://i.imgur.com/oVgRcik.png)
+
+
+..
