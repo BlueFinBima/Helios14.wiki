@@ -1,7 +1,7 @@
 [back to Developing Profiles](https://github.com/BlueFinBima/Helios/wiki/developing-Profiles)
 
 
-![](blob:https://imgur.com/4f59c259-cc5b-47bd-aac3-48276b859b39)
+![](https://i.imgur.com/VfZCush.png)
 
 This is an advanced potentiometer that can be rotated, like the regular ones, but can be translated in horizontal and vertical directions too.
 For that, 3 sections can be defined:
