@@ -9,7 +9,7 @@
 
 ### Potentiometers
 * [Endless Potentiometer](https://github.com/BlueFinBima/Helios/wiki/Endless-Potentiometer)
-* [Potentiomter Trans & Rot](https://github.com/BlueFinBima/Helios/wiki/Potentiomter-Trans-Rot)
+* [Potentiomter Trans & Rot](https://github.com/BlueFinBima/Helios/wiki/Potentiometer-Trans-Rot)
 * [Potentiometer-Knob 1](https://github.com/BlueFinBima/Helios/wiki/Potentiometer)
 
 ### Rockers
