@@ -4,7 +4,7 @@
 
 ![](https://i.imgur.com/6R0cMqr.png)
 
-This rockers Switch let you control the flow of a Keeboard.
+This rockers Switch let you control the flow of a [KneeBoard](https://github.com/BlueFinBima/Helios/wiki/Kneeboard).
 
 The output binding of the kneeboard "position changed" need to be conected to the input binging "set Kneeboard position" on the switch, and the output binding of the switch "Kneeboard position changed" need to be conected to the input binging "set position" on the Kneeboard
 
