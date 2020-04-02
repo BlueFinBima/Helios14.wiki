@@ -7,7 +7,7 @@ This control works like a potentiometer, turning the knob from min rotation to m
 
 The control got input value aswell, so can be used to create needles for custom instruments. But be sure to cover the potentiometer with some translucent image to avoid the touch or swipe behaviours. Lately a new Custom Gauge control has been added to Helios, so thats a better solution for create instruments
 
-In this example the potentiometer is used in the F18 profile:
+In this example some potentiometers used in the F18 profile:
 
 ![](https://i.imgur.com/QR2o5G1.png)
 
