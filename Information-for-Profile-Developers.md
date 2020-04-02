@@ -6,3 +6,6 @@
 * [Rectangle Fill](https://github.com/BlueFinBima/Helios/wiki/rectangle-Fill)
 * [Rectangle](https://github.com/BlueFinBima/Helios/wiki/rectangle)
 * [line](https://github.com/BlueFinBima/Helios/wiki/line)
+
+### Rockers
+* [Kneeboard Switch](https://github.com/BlueFinBima/Helios/wiki/Kneeboard-Switch)
