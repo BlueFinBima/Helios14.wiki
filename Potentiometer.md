@@ -10,6 +10,13 @@ The control got input value aswell, so can be used to create needles for custom 
 In this example the potentiometer is used in the F18 profile:
 
 ![](https://i.imgur.com/QR2o5G1.png)
+
+Here two potentiometers used to create the two needles of the instrument:
+
+![](https://i.imgur.com/AIjfAH9.png)
+
+
+..
 ..
 
 
