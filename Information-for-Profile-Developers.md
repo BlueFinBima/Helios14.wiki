@@ -9,3 +9,11 @@
 
 ### Rockers
 * [Kneeboard Switch](https://github.com/BlueFinBima/Helios/wiki/Kneeboard-Switch)
+
+### Miscellaneous
+* [Guard Empty](https://github.com/BlueFinBima/Helios/wiki/Guard-Empty)
+* [Custom Drum](https://github.com/BlueFinBima/Helios/wiki/Custom-Drum)
+* [Custom Tape](https://github.com/BlueFinBima/Helios/wiki/Custom-Tape)
+* [Custom Gauge](https://github.com/BlueFinBima/Helios/wiki/Custom-Gauge)
+* [Screen Replicator](https://github.com/BlueFinBima/Helios/wiki/Screen-Replicator)
+
