@@ -1,5 +1,19 @@
-## This section is for hints and tips about developing the Helios Codebase
+## Concepts ##
 
+Concepts relevant to Helios Developers include:
+
+[[Viewports]]
+[[Monitor Setup]]
+[[Lua]]
+[[export.lua]]
+[[Helios Profile]]s
+[[Helios Monitor]]s
+[[Helios Interface]]s
+[[Helios Plugin]]s
+[[Helios Control]]s
+[[Status Report Items]]
+
+## This section is for hints and tips about developing the Helios Codebase
 
 Using the "Development" project configuration in Visual Studio gives the ability to detect soft loops see [#176 Development build type that causes Control Center to trace loops](https://github.com/BlueFinBima/Helios/pull/176)
 
