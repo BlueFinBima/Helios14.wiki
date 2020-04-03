@@ -2,16 +2,16 @@
 
 Concepts relevant to Helios Developers include:
 
-[[Viewports]]
-[[Monitor Setup]]
-[[Lua]]
-[[export.lua]]
-[[Helios Profile]]s
-[[Helios Monitor]]s
-[[Helios Interface]]s
-[[Helios Plugin]]s
-[[Helios Control]]s
-[[Status Report Items]]
+- [[Viewports]]
+- [[Monitor Setup]]
+- [[Lua]]
+- [[export.lua]]
+- [[Helios Profile]]s
+- [[Helios Monitor]]s
+- [[Helios Interface]]s
+- [[Helios Plugin]]s
+- [[Helios Control]]s
+- [[Status Report Items]]
 
 ## This section is for hints and tips about developing the Helios Codebase
 
