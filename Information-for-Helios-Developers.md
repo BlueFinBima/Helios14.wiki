@@ -2,7 +2,7 @@
 
 Concepts relevant to Helios Developers include:
 
-- [[Viewports]]
+- [[Viewport]]s
 - [[Monitor Setup]]
 - [[Lua]]
 - [[export.lua]]
