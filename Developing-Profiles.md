@@ -1,3 +1,9 @@
+### Indicators
+* [Caution Indicator](https://github.com/BlueFinBima/Helios/wiki/Caution-Indicator)
+* [Anunciator](https://github.com/BlueFinBima/Helios/wiki/Anunciator)
+* [Green Light](https://github.com/BlueFinBima/Helios/wiki/Green-Light)
+* [Indicator - Square](https://github.com/BlueFinBima/Helios/wiki/Indicator-Square)
+
 ### Panel decorations
 * [Label](https://github.com/BlueFinBima/Helios/wiki/Panel-Decorations-Label)
 * [Translucent Image](https://github.com/BlueFinBima/Helios/wiki/Translucent-Image)
