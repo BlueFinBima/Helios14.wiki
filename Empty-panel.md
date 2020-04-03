@@ -19,4 +19,11 @@ In this image note how all the main sections of the profile are defined as panel
 
 ![](https://i.imgur.com/bh0ycRC.png)
 
+Clicking twice over the panel it open and then you can see how all th ediferent images and buttons are organized indside:
+
+![](https://i.imgur.com/WrTtxD8.png)
+
+
+
+
 ..
