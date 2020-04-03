@@ -7,6 +7,12 @@
 * [Rectangle](https://github.com/BlueFinBima/Helios/wiki/rectangle)
 * [line](https://github.com/BlueFinBima/Helios/wiki/line)
 
+### Panels
+* [Generic Bezel](https://github.com/BlueFinBima/Helios/wiki/Generic-Bezel)
+* [Empty Panel](https://github.com/BlueFinBima/Helios/wiki/Empty-panel)
+* [Generic Backplate](https://github.com/BlueFinBima/Helios/wiki/Generic-Backplate)
+* [Generic Screws](https://github.com/BlueFinBima/Helios/wiki/Generic-Screws)
+
 ### Potentiometers
 * [Endless Potentiometer](https://github.com/BlueFinBima/Helios/wiki/Endless-Potentiometer)
 * [Potentiomter Trans & Rot](https://github.com/BlueFinBima/Helios/wiki/Potentiometer-Trans-Rot)
