@@ -1,3 +1,5 @@
+## Hiding / Showing ##
+
 The Control Center is the "player" application that runs the [[Profile]] and displays the extra windows on top of or next to your game windows.  For this to work, you will generally run your game in a Windowed mode and run Helios Control Center to draw the additional views on another monitor, or hopefully on a [[Touchscreen]].
 
 Once the profile is started, you can use the "Hide" button on Control Center to hide the control interface itself and keep showing the views created in your profile.  You can also enable [[Hide on Profile Start]] in the Control Center preferences (called "Prefs" in the UI.)  With this option set, Control Center will always go hide if you successfully start a profile.
