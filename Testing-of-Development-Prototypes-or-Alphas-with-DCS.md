@@ -25,5 +25,7 @@ You should have an editor like Visual Studio Code or Notepad++ that can open and
 
 These are needed because you can't report what isn't working without being able to check these files if they were generated incorrectly.
 
-## 5) Bonus ##
+## 5) Not required, but awesome ##
 If you happen to have a Virtual Machine setup like VirtualBox or similar, you could test Helios installer scenarios very easily in that.  @derammo does all their installer testing in VirtualBox and it runs fine.  Even though it is not going to run DCS, using virtual machines for install testing is great because you can roll back to known state with a button press.
+
+Obviously Wireshark is awesome.  If you can listen to the loopback adapter and set a filter, you are golden.
