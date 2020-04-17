@@ -12,6 +12,7 @@ Concepts relevant to Helios Developers include:
 - [[Helios Plugin]]s
 - [[Helios Control]]s
 - [[Status Report Items]]
+- [[Version Numbers]]
 
 ## This section is for hints and tips about developing the Helios Codebase
 
