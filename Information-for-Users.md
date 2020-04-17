@@ -10,3 +10,5 @@ Many things can go wrong during this process and represent common hurdles for ev
 
 ### Command Line Options
 Both the **[[Profile Editor]]** and the **[[Control Center]]** support options when started from the command line.
+
+Command line options are displayed in a message box if either application is started with invalid options. [[H1.6]]
