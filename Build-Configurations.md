@@ -19,6 +19,8 @@ This is the configuration we ship, specifically Release|x64.
 ## Development
 This is a configuration that must not be shipped.  It is a variation of Debug with additional defines that allows the use of code that actually executes differently than the released product.  Please place any development-only code that should not be in the product in #if DEVELOPMENT_CONFIGURATION blocks for use only in this configuration. It should only be built as Development|x64.
 
+Initially, there is only a single Development-only code change.  It traces all binding chains and sees if any return to their interface of origin.  This creates the ability to detect soft loops see [#176 Development build type that causes Control Center to trace loops](https://github.com/BlueFinBima/Helios/pull/176)
+
 ## NoInstallers (Solution Only)
 This configuration does not have project configurations.  It builds the Release configuration of every project that is not an installer.  It is used for command line building all projects that can be built via msbuild.
 
