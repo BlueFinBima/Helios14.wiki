@@ -19,5 +19,11 @@ This is the configuration we ship, specifically Release|x64.
 ## Development
 This is a configuration that must not be shipped.  It is a variation of Debug with additional defines that allows the use of code that actually executes differently than the released product.  Please place any development-only code that should not be in the product in #if DEVELOPMENT_CONFIGURATION blocks for use only in this configuration. It should only be built as Development|x64.
 
+## No Installers (Solution Only)
+This configuration does not have project configurations.  It builds the Release configuration of every project that is not an installer.  It is used for command line building all projects that can be built via msbuild.
+
+## Just Installers (Solution Only)
+This configuration does not have project configurations.  It builds the Release configuration of every project that is an installer.  It is used for command line building the installers via devenv.
+
 # Helios 1.6 notes
 Helios 1.6 disallows invalid Configuration|Platform configurations.  All platforms are defined in top-level Platforms.properties and PlatformsForPlugin.properties project files that are included into all projects.
