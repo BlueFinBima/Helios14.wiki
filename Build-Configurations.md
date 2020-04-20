@@ -1,0 +1,20 @@
+Depending on branch and version, the Helios solution file will have a number of configurations and platforms that are supported.  These will be a subset of the following:
+
+# Platforms
+## x64
+This is the platform that indicates 64-bit only usage.  This is the platform that we currently (1.4, 1.6) build for release when we ship a release.  However, it does not support the use of sample data or any other user code execution at design time in Visual Studio or Blend for Visual Studio
+
+## Any CPU - 32-bit preferred = False
+This platform will also execute as 64-bit on 64-bit platforms.  However, it also supports x86 code, which is why it allows the use of Blend and user code for design-time data in the XAML Designer.  It is the correct platform to select for UI development work.
+
+The only allowed configuration for this platform is "Debug" and it may never be shipped.
+
+# Configurations
+## Debug
+This is the normal debugging configuration.  All code development should be done using Debug|x64.  Code must execute the same under this configuration as it does under Release, with a few notable exceptions regarding verbosity.  However, all functionality must operate the same so it can be tested.
+
+## Release
+This is the configuration we ship, specifically Release|x64.
+
+## Development
+This is a configuration that must not be shipped.  It is a variation of Debug with additional defines that allows the use of code that actually executes differently than the released product.  Please place any development-only code that should not be in the product in #if DEVELOPMENT_CONFIGURATION blocks for use only in this configuration. It should only be built as Development|x64.
