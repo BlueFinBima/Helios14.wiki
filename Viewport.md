@@ -6,7 +6,7 @@ If a DCS aircraft has a cockpit instrument ("device") that supports an external 
 
 Additional viewports (the ones that are not the UI view or the main 3D view) as frequently called "viewport exports" or "exported viewports" or just "exports" which is also confusing, because "export" means multiple unrelated things in DCS (see [[export.lua]]).
 
-# Implementation
+## Implementation
 
 We could use more information about how it actually works, so please edit this section.
 
