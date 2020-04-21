@@ -1,0 +1,20 @@
+To build Helios for the first time on Visual Studio 2019, you may need to work around some problems in how Visual Studio handles nuget packages.  Specifically, the automatic inclusion of project file snippets from included nuget packages.
+
+For background, see
+https://sushihangover.github.io/nuget-and-msbuild-targets/
+
+In practice, you may find that Visual Studio does not copy the native libraries to the build output on the first try, so nothing with native binaries will run correctly.  This problem was previously observed with the Lua53.dll in various cases.  So far, we have found no good solution, so the following workaround should be used:
+
+- Clone the repo
+- Check out the branch you wish to build
+- Open Helios.sln (for 1.4) or BuildMeFirst.sln (for 1.6) in Visual Studio
+- Build the solution
+  - this step appears to "install" the required nuget packages and make their automatic .props files and .targets files available for inclusion
+- Close Visual Studio
+ 
+- Open the same solution again
+  - this time, Projects will actually include the automatically "included" files
+- Clean solution
+- Build solution
+
+- If building Helios 1.6, you can now open and build Helios.sln
