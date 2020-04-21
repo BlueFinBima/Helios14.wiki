@@ -17,5 +17,5 @@ In practice, you may find that Visual Studio does not copy the native libraries 
 - Clean solution
 - Build solution
 
-- If building 1.4, you are now done
+- If building Helios 1.4, you are now done
 - If building Helios 1.6, you can now open and build Helios.sln
