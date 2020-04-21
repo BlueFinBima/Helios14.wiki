@@ -5,3 +5,9 @@ Viewports are created by editing a [[Monitor Setup]] file and then selecting the
 If a DCS aircraft has a cockpit instrument ("device") that supports an external viewport with the same name, then it will find this viewport and show its data there.  For example, most planes that have MFDs call the left one's viewport "LEFT_MFCD," so it will be shown if your selected monitor setup has a viewport with that name.  If it does not have such a viewport, nothing happens.
 
 Additional viewports (the ones that are not the UI view or the main 3D view) as frequently called "viewport exports" or "exported viewports" or just "exports" which is also confusing, because "export" means multiple unrelated things in DCS (see [[export.lua]]).
+
+# Implementation
+
+We could use more information about how it actually works, so please edit this section.
+
+DCS native code renders instruments onto 2D images internally somewhere.  Then it texture maps them into the 3D scene.  However, it also reads certain Lua files when it does this rendering, to allow them to configure and customize the look without having to go into their hard code.  One of the things you can configure is looking for a viewport by name in the monitor setup and also rendering the image at that location.  We modify the Lua files to turn on this feature for instruments that support it, but didn't originally enable it.  So we don't really participate in the rendering at all.  We just ask DCS to do it, and we can customize a few of the rendering parameters.  But of course those also get used when the view is rendered into the cockpit.  That's why people are always trying to make their RWRs look nicer but then they look unreadable in the cockpit, for example.   As of this writing, it does not seem that modders have figured out how to influence the brightness or how to use separate rendering parameters for the two uses of the view.
