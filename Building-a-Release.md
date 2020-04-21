@@ -35,4 +35,5 @@ Build logs are emitted as binary logs in these files:
 - prebuild.binlog (From BuildMeFirst.sln build)
 - build.binlog (From building of all assemblies)
 - [no log] (From building of installers)
+
 Binary log files have full detail in a compact format.  See https://msbuildlog.com/
