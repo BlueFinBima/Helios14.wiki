@@ -9,7 +9,7 @@ In practice, you may find that Visual Studio does not copy the native libraries 
 
 - Before building, just do ```nuget restore Helios.sln``` in the root of your repo clone
 - Now everything works perfectly on the first try
-- Note: Helios 1.6 still requires you to build BuildMeFirst.sln before building Helios.sln
+- Note: Helios 1.6 still requires you to build BuildMeFirst.sln before building Helios.sln the first time
 
 ## Case 2: You don't use nuget from the command line normally:
 
