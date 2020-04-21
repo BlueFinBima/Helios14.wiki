@@ -28,3 +28,11 @@ from https://stackoverflow.com/questions/8648428/an-error-occurred-while-validat
 
 # Building
 In the Helios repo root, run ```build 1.6.BUILD.REVISION``` where BUILD is your [[build number|Version Numbers]] and REVISION is your [[revision number.|Version Numbers]]
+
+# Logs
+Build logs are emitted as binary logs in these files:
+- clean.binlog (From cleaning process)
+- prebuild.binlog (From BuildMeFirst.sln build)
+- build.binlog (From building of all assemblies)
+- [no log] (From building of installers)
+Binary log files have full detail in a compact format.  See https://msbuildlog.com/
