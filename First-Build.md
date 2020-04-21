@@ -18,4 +18,5 @@ In practice, you may find that Visual Studio does not copy the native libraries 
 - Build solution
 
 - If building Helios 1.4, you are now done
-- If building Helios 1.6, you can now open and build Helios.sln
+
+- If building Helios 1.6, building the BuildMeFirst solution will have downloaded the git submodules because Visual Studio does not support them itself.  It will also have generated fresh Simulator Viewport Templates that are needed for the Helios build.  You can now open and build Helios.sln
