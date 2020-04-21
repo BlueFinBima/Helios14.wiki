@@ -16,7 +16,7 @@ Concepts relevant to Helios Developers include:
 Development process topics include:
 
 - [[Version Numbers]]
-- [[First Build]]
 - [[Build Configurations]]
+- [[First Build]]
 - [Building a release (Version 1.4 only)](https://github.com/BlueFinBima/Helios/blob/Dev/Docs/Helios%20-%20Notes%20for%20creating%20a%20Release.md) 
  
