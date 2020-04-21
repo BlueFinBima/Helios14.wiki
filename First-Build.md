@@ -11,6 +11,8 @@ In practice, you may find that Visual Studio does not copy the native libraries 
 - Now everything works perfectly on the first try
 - Note: Helios 1.6 still requires you to build BuildMeFirst.sln before building Helios.sln the first time
 
+Note: you can get command line nuget here: https://www.nuget.org/downloads
+
 ## Case 2: You don't use nuget from the command line normally:
 
 The following workaround should be used:
