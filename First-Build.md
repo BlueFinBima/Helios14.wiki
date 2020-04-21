@@ -5,11 +5,11 @@ https://sushihangover.github.io/nuget-and-msbuild-targets/
 
 In practice, you may find that Visual Studio does not copy the native libraries to the build output on the first try, so nothing with native binaries will run correctly.  This problem was previously observed with the Lua53.dll in various cases.  
 
-## Case 1: Super badass using nuget.exe from the command line anyway:
+## Case 1: Badass using nuget.exe from the command line anyway:
 
-- Before building, just do ```nuget restore Helios.sln``` in the root of your repo clone
+- Before opening any solution file, just do ```nuget restore Helios.sln``` in the root of your repo clone
 - Now everything works perfectly on the first try
-- Note: Helios 1.6 still requires you to build BuildMeFirst.sln before building Helios.sln the first time
+- Note: Helios 1.6 still requires you to build BuildMeFirst.sln before building Helios.sln the first time, as below
 
 Note: you can get command line nuget here: https://www.nuget.org/downloads
 
