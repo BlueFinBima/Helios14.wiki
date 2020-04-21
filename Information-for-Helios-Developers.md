@@ -13,6 +13,7 @@ Concepts relevant to Helios Developers include:
 - [[Helios Control]]s
 - [[Status Report Items]]
 - [[Version Numbers]]
+- [[First Build]]
 - [[Build Configurations]]
 
 ## This section is for hints and tips about developing the Helios Codebase
