@@ -10,3 +10,6 @@ To get your Control Center view back to either change things, run another profil
 
 2) You can add controls in your Profile to bring up Control Center.  In [[Profile Editor]], you can create a [[Binding]] to an [[Output]] on the [[Interface|Helios Interface]] called [[Profile|Profile Interface]].  This extremely poorly named interface is like an interface to Helios itself to make it do stuff like show or hide the Control Center, shut down, or even run another application (if you are super brave.)
 
+## Settings
+
+Control Center reads some settings that are set by Profile Editor.  However, these settings are simply written to an XML file and there is no mechanism for Control Center to find out that settings have changed.  Even if Control Center did re-read the settings file, the design of Helios precludes the affected components finding out that their settings are changed.  Therefore, Control Center must always be started after configuration in Profile Editor is completed.
