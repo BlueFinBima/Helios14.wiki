@@ -8,7 +8,7 @@ To get your Control Center view back to either change things, run another profil
 
 1) You can Alt-Tab to the Helios Control Center application and let Windows bring it back up for you
 
-2) You can add controls in your Profile to bring up Control Center.  In [[Profile Editor]], you can create a [[Binding]] to an [[Output]] on the [[Interface|Helios Interface]] called [[Profile|Profile Interface]].  This extremely poorly named interface is like an interface to Helios itself to make it do stuff like show or hide the Control Center, shut down, or even run another application (if you are super brave.)
+2) You can add controls in your Profile to bring up Control Center.  In [[Profile Editor]], you can create a [[Binding]] to an [[Output]] on the [[Interface|Helios Interface]] called [[Profile|Profile Interface]].  This extremely poorly named interface is like an interface to Helios itself to make it do stuff like show or hide the Control Center, shut down, or even run another application (if you are very brave.)
 
 ## Settings
 
