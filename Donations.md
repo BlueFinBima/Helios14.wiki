@@ -9,7 +9,7 @@ Version 1.6 was created mainly by derammo, who also provides fixes and features 
 does not need your money, but if you are rich and you really want to give something, 
 here is a link:  https://patreon.com/derammo
 
-All the beautiful profiles and some of the code in Helios were created by Capt Zeen.  His donations link is on his own site https://captzeen.com
+All the beautiful profiles and some of the code in Helios were created by Capt Zeen.  His donations link is on his own site http://captzeen.com
  
 Other contributors to the Helios project are listed in the product itself.  You can find most of them
 hanging out on Capt Zeen's discord.
