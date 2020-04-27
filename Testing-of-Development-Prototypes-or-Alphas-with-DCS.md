@@ -8,10 +8,9 @@ For the duration of testing, you will need to be able to reset the DCS installat
 
 It is really easy to just install another DCS on your machine for this purpose.  It doesn't need to be fast, so you don't have to put it on SSD even.
 
-## 2) Ability to archive and restore all your previous Helios installation, if any. ##
-Sometimes, we will want to install a dev build over an existing Helios installation and test if it does the right thing.  Sometimes, we will want to have an entirely clean Helios documents folder and installation folder.  You need to be able to make that happen.  If you also use the same computer for playing DCS, then you need to be comfortable archiving all your stuff safely and putting it back after you are done evaluating the prototype.
+~~2) Ability to archive and restore all your previous Helios installation, if any.~~
 
-There is currently no way to install a future version of Helios alongside an existing Helios install.  So you have to be comfortable reinstalling Helios and restoring the Documents folders accordingly.
+Development builds now install as a separate product with separate Documents folders, so you don't need to worry about your existing Helios 1.4 install.
 
 ## 3) Ability to open and view some files ##
 You should have an editor like Visual Studio Code or Notepad++ that can open and edit some config files.
