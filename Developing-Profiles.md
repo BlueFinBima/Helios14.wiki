@@ -1,3 +1,9 @@
+### Indicators
+* [Caution Indicator](https://github.com/BlueFinBima/Helios/wiki/Caution-Indicator)
+* [Anunciator](https://github.com/BlueFinBima/Helios/wiki/Anunciator)
+* [Green Light](https://github.com/BlueFinBima/Helios/wiki/Green-Light)
+* [Indicator - Square](https://github.com/BlueFinBima/Helios/wiki/Indicator-Square)
+
 ### Panel decorations
 * [Label](https://github.com/BlueFinBima/Helios/wiki/Panel-Decorations-Label)
 * [Translucent Image](https://github.com/BlueFinBima/Helios/wiki/Translucent-Image)
@@ -6,6 +12,12 @@
 * [Rectangle Fill](https://github.com/BlueFinBima/Helios/wiki/rectangle-Fill)
 * [Rectangle](https://github.com/BlueFinBima/Helios/wiki/rectangle)
 * [line](https://github.com/BlueFinBima/Helios/wiki/line)
+
+### Panels
+* [Generic Bezel](https://github.com/BlueFinBima/Helios/wiki/Generic-Bezel)
+* [Empty Panel](https://github.com/BlueFinBima/Helios/wiki/Empty-panel)
+* [Generic Backplate](https://github.com/BlueFinBima/Helios/wiki/Generic-Backplate)
+* [Generic Screws](https://github.com/BlueFinBima/Helios/wiki/Generic-Screws)
 
 ### Potentiometers
 * [Endless Potentiometer](https://github.com/BlueFinBima/Helios/wiki/Endless-Potentiometer)
