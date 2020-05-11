@@ -1,3 +1,7 @@
+# Introduction: Monitor configuration on test machine 
+
+Note that the main display is the middle display so it has windows coordinate 0,0 at its top left corner.  The left display has negative X coordinates, and negative and positive Y coordinates.
+
 ![image](images/monitorsetuplogic/1.png)
 
 # Case 1: Trivial case declaring the entire desktop resolution to force 0,0 to top left
