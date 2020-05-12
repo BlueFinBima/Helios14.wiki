@@ -5,6 +5,7 @@ Note that the main display is the middle display so it has windows coordinate 0,
 All tests performed with 2.5.5.41371.1
 
 ![image](images/monitorsetuplogic/1.png)
+[full size](images/monitorsetuplogic/1.png)
 
 # Case 1: Trivial case declaring the entire desktop resolution to force 0,0 to top left
 
@@ -46,6 +47,7 @@ options
 ```
 
 ![image](images/monitorsetuplogic/2.png)
+[full size](images/monitorsetuplogic/2.png)
 
 # Case 2: The main viewport fits into the main display and all other displays by sliding it down.
 
@@ -87,6 +89,7 @@ options
 ```
 
 ![image](images/monitorsetuplogic/3.png)
+[full size](images/monitorsetuplogic/3.png)
 
 # Case 3: The main viewport would have fit starting at main display but DCS chose not to.
 
@@ -128,6 +131,7 @@ options
 ```
 
 ![image](images/monitorsetuplogic/4.png)
+[full size](images/monitorsetuplogic/4.png)
 
 # Case 4: The main viewport is the same size as the main display.
 
@@ -169,3 +173,4 @@ options
 ```
 
 ![image](images/monitorsetuplogic/5.png)
+[full size](images/monitorsetuplogic/5.png)
