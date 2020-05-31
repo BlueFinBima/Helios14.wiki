@@ -8,7 +8,7 @@ number for version comparisons.  So all builds from the same year are considered
 Version numbers are 1.6.BUILD.REVISION, as intended by Microsoft and required by MSI to function correctly.  There are additional rules for assigning these numbers for Helios:
 
 - Never ship the same 1.6.BUILD combination twice.  Increment BUILD for at least every release candidate.
-- BUILD must be at least 2000 for a released build.
+- BUILD must be at least 3000 for a released build to avoid confusion with 1.4 numbers.
 - REVISION doesn't do anything in the installer, so you can't use it to differentiate releases.  However, you can increment it when you are repeating a build because you found problems with it before you gave it to anyone else.
 - Development prototypes sent out privately for testing must have a build number between 1000 and 1999 inclusive.
 - If a build has this type of build number, then a few things in Helios change:
